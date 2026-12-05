@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kajopn8n-gif.github.io/fitalarm-web/sitemap.xml

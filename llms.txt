@@ -1,0 +1,18 @@
+# FitAlarm
+
+> FitAlarm is an alarm clock app for iPhone and Android for heavy sleepers and people who snooze. The alarm keeps ringing until you complete a wake-up mission: camera-counted push-ups, squats, sit-ups, jumping jacks or plank, a step goal, math, typing, memory or a photo away from your bed.
+
+- App Store: https://apps.apple.com/app/id6765888739
+- Google Play: https://play.google.com/store/apps/details?id=com.kajop.fitalarm
+- Free to download. Premium (camera-counted exercises, no ads) starts with a 3-day free trial.
+- Up to three missions per alarm; points, streaks and a weekly league.
+- On iPhone, alarms use Apple AlarmKit and ring in Silent mode and Focus.
+- 47 languages.
+
+## Pages
+- [FitAlarm](https://kajopn8n-gif.github.io/fitalarm-web/): FitAlarm is a loud alarm clock for heavy sleepers. To turn it off you complete a mission: the camera counts push-ups or squats, or you solve math, walk or take a photo. iPhone and Android.
+- [Best alarm for heavy sleepers: one you can't snooze](https://kajopn8n-gif.github.io/fitalarm-web/heavy-sleeper-alarm.html): Sleep through alarms? FitAlarm is an alarm app for heavy sleepers: it keeps ringing until you get out of bed and finish a mission like squats, push-ups, steps or math.
+- [Exercise alarm clock: do push-ups or squats to stop the alarm](https://kajopn8n-gif.github.io/fitalarm-web/exercise-alarm-clock.html): An alarm clock that turns off only after you exercise. FitAlarm uses the camera to count push-ups, squats, sit-ups and jumping jacks, and to time a plank.
+- [How to stop hitting snooze: 7 tips that actually work](https://kajopn8n-gif.github.io/fitalarm-web/how-to-stop-snoozing.html): Why we hit snooze, why it makes mornings worse, and 7 practical ways to stop, including alarms that require you to get out of bed.
+- [FitAlarm vs Alarmy: which mission alarm should you use?](https://kajopn8n-gif.github.io/fitalarm-web/fitalarm-vs-alarmy.html): An honest comparison of FitAlarm and Alarmy, two alarm apps that make you complete a mission before the alarm stops. What is the same, what is different, and who each one suits.
+- [New Year No-Snooze Challenge 2027: wake up on the first alarm](https://kajopn8n-gif.github.io/fitalarm-web/new-year-wake-up-challenge.html): Make waking up early your New Year's resolution that sticks. Join the FitAlarm New Year No-Snooze Challenge, January 4 to February 1, 2027.
