@@ -11,11 +11,6 @@
 
 ## Pages
 - [FitAlarm](https://kajopn8n-gif.github.io/fitalarm-web/): FitAlarm is a loud alarm clock for heavy sleepers. To turn it off you complete a mission: the camera counts push-ups or squats, or you solve math, walk or take a photo. iPhone and Android.
-- [Best alarm for heavy sleepers: one you can't snooze](https://kajopn8n-gif.github.io/fitalarm-web/heavy-sleeper-alarm.html): Sleep through alarms? FitAlarm is an alarm app for heavy sleepers: it keeps ringing until you get out of bed and finish a mission like squats, push-ups, steps or math.
-- [Exercise alarm clock: do push-ups or squats to stop the alarm](https://kajopn8n-gif.github.io/fitalarm-web/exercise-alarm-clock.html): An alarm clock that turns off only after you exercise. FitAlarm uses the camera to count push-ups, squats, sit-ups and jumping jacks, and to time a plank.
-- [How to stop hitting snooze: 7 tips that actually work](https://kajopn8n-gif.github.io/fitalarm-web/how-to-stop-snoozing.html): Why we hit snooze, why it makes mornings worse, and 7 practical ways to stop, including alarms that require you to get out of bed.
-- [FitAlarm vs Alarmy: which mission alarm should you use?](https://kajopn8n-gif.github.io/fitalarm-web/fitalarm-vs-alarmy.html): An honest comparison of FitAlarm and Alarmy, two alarm apps that make you complete a mission before the alarm stops. What is the same, what is different, and who each one suits.
-- [New Year No-Snooze Challenge 2027: wake up on the first alarm](https://kajopn8n-gif.github.io/fitalarm-web/new-year-wake-up-challenge.html): Make waking up early your New Year's resolution that sticks. Join the FitAlarm New Year No-Snooze Challenge, January 4 to February 1, 2027.
 - [iPhone alarm not going off? 7 fixes that work (2026)](https://kajopn8n-gif.github.io/fitalarm-web/iphone-alarm-not-going-off.html): iPhone alarm silent, too quiet or not ringing at all? Seven quick checks: alarm volume, sound set to None, Focus, Bluetooth, Attention Aware and more.
 - [Android alarm not going off? 8 fixes (Samsung, Pixel and more)](https://kajopn8n-gif.github.io/fitalarm-web/android-alarm-not-going-off.html): Android alarm app not ringing or ringing late? Check battery optimization, exact-alarm permission, notifications, Do Not Disturb and sleeping apps.
 - [Why can't I wake up to my alarm? Causes and what works](https://kajopn8n-gif.github.io/fitalarm-web/why-cant-i-wake-up-to-my-alarm.html): Sleeping through alarms or switching them off without remembering? Why it happens and 6 fixes that work for heavy sleepers.
@@ -23,4 +18,70 @@
 - [Push-up alarm clock: apps that make you exercise to stop the alarm](https://kajopn8n-gif.github.io/fitalarm-web/push-up-alarm-clock.html): How push-up and squat alarm apps work, what to look for (camera counting, AlarmKit, privacy) and how to set one up on iPhone and Android.
 - [Best alarm app for ADHD: 5 features that actually help (2026)](https://kajopn8n-gif.github.io/fitalarm-web/best-alarm-app-for-adhd.html): Normal alarms are easy to ignore. 5 alarm features that help people with ADHD get up and stay on track: missions, distance, routines, streaks and loud sounds.
 - [How to overcome sleep inertia: wake up without the fog](https://kajopn8n-gif.github.io/fitalarm-web/how-to-overcome-sleep-inertia.html): Groggy for an hour after waking? What sleep inertia is, why it happens and 7 practical ways to shake it off faster.
+- [Alarm app that makes you get out of bed (2026)](https://kajopn8n-gif.github.io/fitalarm-web/alarm-app-that-makes-you-get-out-of-bed.html): Looking for an alarm that forces you to get up? How get-out-of-bed alarms work, which missions really get you on your feet, and how to set one up on iPhone or Android.
+- [Alarm app that makes you do math to turn it off (2026)](https://kajopn8n-gif.github.io/fitalarm-web/alarm-app-that-makes-you-do-math.html): Want an alarm that makes you solve math problems before it stops? How math alarms work, which difficulty to choose, and why combining math with movement works even better.
+- [Alarm app that makes you take a picture to turn it off](https://kajopn8n-gif.github.io/fitalarm-web/alarm-app-that-makes-you-take-a-picture.html): An alarm that only stops when you photograph something in another room is one of the best ways to get out of bed. How photo alarms work and how to set one up.
+- [Free Alarmy alternative for iPhone and Android (2026)](https://kajopn8n-gif.github.io/fitalarm-web/alarmy-alternative.html): Looking for an Alarmy alternative? What to look for in a mission alarm, and how FitAlarm compares: exercise missions, up to three missions per alarm, streaks and a weekly league.
+- [How to make your alarm louder on iPhone, Android and Samsung](https://kajopn8n-gif.github.io/fitalarm-web/how-to-make-alarm-louder.html): Alarm too quiet? Step-by-step ways to make the alarm louder on iPhone, Pixel and Samsung: the right volume slider, louder tones, Bluetooth, and alarm apps with a volume boost.
+- [Is hitting snooze bad for you? What happens when you snooze](https://kajopn8n-gif.github.io/fitalarm-web/is-snoozing-bad-for-you.html): Does snoozing help or make you more tired? What happens in your body when you hit snooze, who it affects most, and simple ways to stop.
+- [How to wake up early without feeling tired (even at 5 am)](https://kajopn8n-gif.github.io/fitalarm-web/how-to-wake-up-early.html): Want to wake up at 5 or 6 am without feeling exhausted? A realistic plan: move your wake-up time gradually, fix your bedtime, use light and movement, and make the alarm impossible to ignore.
+- [How to wake up a teenager for school (without a daily fight)](https://kajopn8n-gif.github.io/fitalarm-web/how-to-wake-up-a-teenager.html): Teen sleeps through every alarm? Why teenagers struggle in the morning, what helps, and how a mission alarm can hand responsibility back to them.
+- [How many alarms should you set to wake up? (one is better)](https://kajopn8n-gif.github.io/fitalarm-web/how-many-alarms-should-you-set.html): Do you set five alarms and still wake up late? Why multiple alarms often backfire, and how to wake up reliably with one.
+- [How to wake up for Fajr: practical tips and an alarm that helps](https://kajopn8n-gif.github.io/fitalarm-web/how-to-wake-up-for-fajr.html): Struggling to wake up for Fajr? Practical tips: sleep earlier, prepare the night before, put the alarm across the room, and use an alarm you cannot turn off half asleep.
+- [How to wake up when it's dark outside: winter morning tips](https://kajopn8n-gif.github.io/fitalarm-web/how-to-wake-up-in-winter.html): Dark winter mornings make waking up much harder. Why it happens and what helps: bright light right away, a steady schedule, movement and an alarm you cannot snooze.
+- [Best alarm app features for shift workers and night shifts](https://kajopn8n-gif.github.io/fitalarm-web/alarm-app-for-shift-workers.html): Rotating shifts, night shifts and daytime sleep make waking up hard. What a good alarm app for shift workers needs and how to wake up reliably at any hour.
+- [Best alarm for heavy sleepers: one you can't snooze](https://kajopn8n-gif.github.io/fitalarm-web/heavy-sleeper-alarm.html): Sleep through alarms? FitAlarm is an alarm app for heavy sleepers: it keeps ringing until you get out of bed and finish a mission like squats, push-ups, steps or math.
+- [Exercise alarm clock: do push-ups or squats to stop the alarm](https://kajopn8n-gif.github.io/fitalarm-web/exercise-alarm-clock.html): An alarm clock that turns off only after you exercise. FitAlarm uses the camera to count push-ups, squats, sit-ups and jumping jacks, and to time a plank.
+- [How to stop hitting snooze: 7 tips that actually work](https://kajopn8n-gif.github.io/fitalarm-web/how-to-stop-snoozing.html): Why we hit snooze, why it makes mornings worse, and 7 practical ways to stop, including alarms that require you to get out of bed.
+- [FitAlarm vs Alarmy: which mission alarm should you use?](https://kajopn8n-gif.github.io/fitalarm-web/fitalarm-vs-alarmy.html): An honest comparison of FitAlarm and Alarmy, two alarm apps that make you complete a mission before the alarm stops. What is the same, what is different, and who each one suits.
+- [New Year No-Snooze Challenge 2027: wake up on the first alarm](https://kajopn8n-gif.github.io/fitalarm-web/new-year-wake-up-challenge.html): Make waking up early your New Year's resolution that sticks. Join the FitAlarm New Year No-Snooze Challenge, January 4 to February 1, 2027.
 - [Wake-up guides](https://kajopn8n-gif.github.io/fitalarm-web/guides.html): Index of all FitAlarm guides.
+
+## Translations
+All guides are available in 47 languages. Each language has an index at /<language-code>/guides.html:
+- [العربية](https://kajopn8n-gif.github.io/fitalarm-web/ar/guides.html)
+- [বাংলা](https://kajopn8n-gif.github.io/fitalarm-web/bn/guides.html)
+- [Català](https://kajopn8n-gif.github.io/fitalarm-web/ca/guides.html)
+- [Čeština](https://kajopn8n-gif.github.io/fitalarm-web/cs/guides.html)
+- [Dansk](https://kajopn8n-gif.github.io/fitalarm-web/da/guides.html)
+- [Deutsch](https://kajopn8n-gif.github.io/fitalarm-web/de/guides.html)
+- [Ελληνικά](https://kajopn8n-gif.github.io/fitalarm-web/el/guides.html)
+- [Español](https://kajopn8n-gif.github.io/fitalarm-web/es/guides.html)
+- [Español (México)](https://kajopn8n-gif.github.io/fitalarm-web/es-MX/guides.html)
+- [Suomi](https://kajopn8n-gif.github.io/fitalarm-web/fi/guides.html)
+- [Français](https://kajopn8n-gif.github.io/fitalarm-web/fr/guides.html)
+- [Français (Canada)](https://kajopn8n-gif.github.io/fitalarm-web/fr-CA/guides.html)
+- [ગુજરાતી](https://kajopn8n-gif.github.io/fitalarm-web/gu/guides.html)
+- [עברית](https://kajopn8n-gif.github.io/fitalarm-web/he/guides.html)
+- [हिन्दी](https://kajopn8n-gif.github.io/fitalarm-web/hi/guides.html)
+- [Hrvatski](https://kajopn8n-gif.github.io/fitalarm-web/hr/guides.html)
+- [Magyar](https://kajopn8n-gif.github.io/fitalarm-web/hu/guides.html)
+- [Bahasa Indonesia](https://kajopn8n-gif.github.io/fitalarm-web/id/guides.html)
+- [Italiano](https://kajopn8n-gif.github.io/fitalarm-web/it/guides.html)
+- [日本語](https://kajopn8n-gif.github.io/fitalarm-web/ja/guides.html)
+- [ಕನ್ನಡ](https://kajopn8n-gif.github.io/fitalarm-web/kn/guides.html)
+- [한국어](https://kajopn8n-gif.github.io/fitalarm-web/ko/guides.html)
+- [മലയാളം](https://kajopn8n-gif.github.io/fitalarm-web/ml/guides.html)
+- [मराठी](https://kajopn8n-gif.github.io/fitalarm-web/mr/guides.html)
+- [Bahasa Melayu](https://kajopn8n-gif.github.io/fitalarm-web/ms/guides.html)
+- [Nederlands](https://kajopn8n-gif.github.io/fitalarm-web/nl/guides.html)
+- [Norsk](https://kajopn8n-gif.github.io/fitalarm-web/no/guides.html)
+- [ଓଡ଼ିଆ](https://kajopn8n-gif.github.io/fitalarm-web/or/guides.html)
+- [ਪੰਜਾਬੀ](https://kajopn8n-gif.github.io/fitalarm-web/pa/guides.html)
+- [Polski](https://kajopn8n-gif.github.io/fitalarm-web/pl/guides.html)
+- [Português (Brasil)](https://kajopn8n-gif.github.io/fitalarm-web/pt-BR/guides.html)
+- [Português (Portugal)](https://kajopn8n-gif.github.io/fitalarm-web/pt-PT/guides.html)
+- [Română](https://kajopn8n-gif.github.io/fitalarm-web/ro/guides.html)
+- [Русский](https://kajopn8n-gif.github.io/fitalarm-web/ru/guides.html)
+- [Slovenčina](https://kajopn8n-gif.github.io/fitalarm-web/sk/guides.html)
+- [Slovenščina](https://kajopn8n-gif.github.io/fitalarm-web/sl/guides.html)
+- [Svenska](https://kajopn8n-gif.github.io/fitalarm-web/sv/guides.html)
+- [தமிழ்](https://kajopn8n-gif.github.io/fitalarm-web/ta/guides.html)
+- [తెలుగు](https://kajopn8n-gif.github.io/fitalarm-web/te/guides.html)
+- [ไทย](https://kajopn8n-gif.github.io/fitalarm-web/th/guides.html)
+- [Türkçe](https://kajopn8n-gif.github.io/fitalarm-web/tr/guides.html)
+- [Українська](https://kajopn8n-gif.github.io/fitalarm-web/uk/guides.html)
+- [اردو](https://kajopn8n-gif.github.io/fitalarm-web/ur/guides.html)
+- [Tiếng Việt](https://kajopn8n-gif.github.io/fitalarm-web/vi/guides.html)
+- [简体中文](https://kajopn8n-gif.github.io/fitalarm-web/zh-Hans/guides.html)
+- [繁體中文](https://kajopn8n-gif.github.io/fitalarm-web/zh-Hant/guides.html)
